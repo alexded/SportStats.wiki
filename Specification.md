@@ -1,6 +1,6 @@
 - [ ] :: Club
     - [ ] :: Club : Rating
-        - [ ] :: Club : League Rating
+        - [ ] :: [Club : League Rating](https://github.com/alexded/SportStats/wiki/Club-:-League-Rating)
         - [ ] :: Club : UEFA Rating
         - [ ] :: League : UEFA Rating
 
