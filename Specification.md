@@ -1,5 +1,6 @@
 - [ ] :: Club
     - [ ] :: Club : Rating
+        - [ ] :: Club : League Rating
 
 ***
 
