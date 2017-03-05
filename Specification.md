@@ -1,6 +1,8 @@
 - [ ] :: Club
     - [ ] :: Club : Rating
         - [ ] :: Club : League Rating
+        - [ ] :: Club : UEFA Rating
+        - [ ] :: League : UEFA Rating
 
 ***
 
