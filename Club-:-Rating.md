@@ -1,5 +1,5 @@
-User Level
-:: [ ? ] :: [ Каждый клуб обладает значением текущего рейтинга ] 
+### User Level
+- [ ] :: [ ? ] :: [ Каждый клуб обладает значением текущего рейтинга ] 
 
 Interface Level
 :: [ ? ] :: [ Club : Rating ] [ League : UEFA Rating ] [ Club : UEFA Rating ] [ Club : League Rating ] 
