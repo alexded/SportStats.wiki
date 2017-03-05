@@ -1,5 +1,5 @@
 - [ ] :: Club
-- [ ] :: Club : Rating
+    - [ ] :: Club : Rating
 
 ***
 
