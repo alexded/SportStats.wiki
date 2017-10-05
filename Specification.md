@@ -9,7 +9,7 @@
         - [ ] :: Home And Guest Factors
 - [ ] :: **League**
     - [ ] :: Rating
-- [ ] :: Match Rating List
+- [ ] :: [Match Rating List](https://github.com/alexded/SportStats/wiki/Match-Rating-List)
 ***
 
 :: [ Interface Level ] :: [ ? ] :: [ Club : League Rating ] :: [ Этот рейтинг формируется на основе текущих показателей клуба в лиге - количество сыгранных игр, набранных очков, забитых и пропущенных мячей... ]
