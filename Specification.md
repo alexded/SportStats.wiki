@@ -6,6 +6,7 @@
 - [ ] :: **Match**
     - [ ] :: [Rating](https://github.com/alexded/SportStats/wiki/Match-:-Rating)
         - [ ] :: On The Date
+        - [ ] :: Home And Guest Factors
 - [ ] :: **League**
     - [ ] :: Rating
 ***
