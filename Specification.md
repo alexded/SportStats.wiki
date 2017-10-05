@@ -1,5 +1,5 @@
 - [ ] :: **Club**
-    - [ ] :: Rating
+    - [ ] :: [Rating](https://github.com/alexded/SportStats/wiki/Club-:-Rating)
         - [ ] :: Period Scope
     - [ ] :: [League Rating](https://github.com/alexded/SportStats/wiki/Club-:-League-Rating)
     - [ ] :: UEFA Rating
