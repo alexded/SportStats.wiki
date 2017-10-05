@@ -4,7 +4,7 @@
     - [ ] :: [League Rating](https://github.com/alexded/SportStats/wiki/Club-:-League-Rating)
     - [ ] :: UEFA Rating
 - [ ] :: **Match**
-    - [ ] :: [Rating](https://github.com/alexded/SportStats/wiki/Match-:-Rating)
+    - [x] :: [Rating](https://github.com/alexded/SportStats/wiki/Match-:-Rating)
         - [ ] :: On The Date
         - [ ] :: Home And Guest Factors
 - [ ] :: **League**
