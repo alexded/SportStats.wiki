@@ -1,3 +1,6 @@
+[Specification](https://github.com/alexded/SportStats/wiki/Specification)
+
+-----
 ### User Level
 - [ ] :: [ ? ] :: [ Club : Rating ] :: [ Каждый клуб обладает значением текущего рейтинга ]
 - [ ] :: [ ? ] :: [ Club : Rating : Formula ] :: [ Текущий рейтинг клуба рассчитывается на основании значений следующих параметров: рейтинг клуба в лиге, рейтинг UEFA клуба, рейтинг UEFA лиги клуба ] 
